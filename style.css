@@ -78,6 +78,10 @@ body{
         background-size: cover;
         background-position: center;
     }
+
+    .counter{
+        margin-bottom: 69px;
+    }
     
 }
 
